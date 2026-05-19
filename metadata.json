@@ -1,0 +1,6 @@
+{
+  "name": "Text to Speech & Voice Recorder",
+  "description": "High-quality text-to-speech with authentic Indian and Nepali voices and voice recording management.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

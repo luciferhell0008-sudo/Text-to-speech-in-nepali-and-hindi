@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Custom waveform animation */
+@keyframes voice-wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.wave-bar {
+  animation: voice-wave 1.2s ease-in-out infinite;
+}
+
+.wave-bar:nth-child(2n) {
+  animation-delay: 0.1s;
+}
+.wave-bar:nth-child(3n) {
+  animation-delay: 0.2s;
+}
+.wave-bar:nth-child(4n) {
+  animation-delay: 0.35s;
+}
+.wave-bar:nth-child(5n) {
+  animation-delay: 0.15s;
+}
